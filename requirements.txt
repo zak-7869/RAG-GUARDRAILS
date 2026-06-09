@@ -1,0 +1,11 @@
+streamlit 
+langgraph 
+langchain-groq 
+langchain-community 
+chromadb 
+langchain-openai
+langchain-core
+langchain-classic
+python-dotenv
+pydantic
+duckduckgo-search
